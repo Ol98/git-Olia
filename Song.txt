@@ -31,13 +31,10 @@ But now I'm insecure, and I care what people think
 My name's Blurryface and I care what you think
 My name's Blurryface and I care what you think
 
-[Chorus]
-Wish we could turn back time to the good old days
-When our mama sang us to sleep, but now we're stressed out (Oh)
-Wish we could turn back time (Oh) to the good old days (Oh)
-When our mama sang us to sleep, but now we're stressed out
-We're stressed out
+merge conflict
 
+
+Added text to feature branch to check merge conflict
 
 
 
