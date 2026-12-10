@@ -33,6 +33,8 @@ My name's Blurryface and I care what you think
 
 merge conflict
 
+Added text to feature branch to check merge conflict
+
 
 
 
