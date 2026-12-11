@@ -39,3 +39,4 @@ Added text to feature branch to check merge conflict
 
 
 НОВИЙ КОМІТ
+for tag only
